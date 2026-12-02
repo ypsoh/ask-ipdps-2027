@@ -24,5 +24,5 @@ Repo: <https://github.com/ypsoh/ask-ipdps-2027>
 - [x] Publish the CFP tracks, formatting requirements, and concrete dates.
 - [x] Add a workshop hero and downloadable CFP.
 - [ ] Add the keynote and program committee once confirmed.
-- [ ] Add the Linklings submission link when the CFP is released.
+- [x] Add the Linklings submission link and ASK submission instructions.
 - [ ] Replace the preliminary program description with the detailed schedule.
